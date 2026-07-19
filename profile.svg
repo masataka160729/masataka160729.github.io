@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="title desc">
+<title id="title">Student and technology illustration</title>
+<desc id="desc">A simple illustration of a student using a laptop beside AI and code symbols.</desc>
+<rect width="600" height="480" rx="32" fill="#e7f0f7"/>
+<circle cx="300" cy="155" r="62" fill="#f0c7a6"/>
+<path d="M238 147c3-58 119-86 129 3-28-19-72-26-129-3z" fill="#243447"/>
+<rect x="205" y="218" width="190" height="145" rx="42" fill="#6096ba"/>
+<rect x="135" y="285" width="330" height="145" rx="18" fill="#ffffff" stroke="#274c77" stroke-width="8"/>
+<circle cx="300" cy="352" r="18" fill="#274c77"/>
+<path d="M72 112h108M126 58v108" stroke="#6096ba" stroke-width="16" stroke-linecap="round"/>
+<path d="M435 90h90v70h-90z" fill="none" stroke="#274c77" stroke-width="12"/>
+<path d="M460 80v-24M500 80v-24M460 184v-24M500 184v-24M425 110h-24M425 144h-24M549 110h-24M549 144h-24" stroke="#274c77" stroke-width="10" stroke-linecap="round"/>
+<text x="480" y="135" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#274c77">AI</text>
+<path d="M85 245l30-28 30 28M85 245l30 28 30-28" fill="none" stroke="#274c77" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

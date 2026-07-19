@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Masataka's Tech Portfolio | Home</title>
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="site-header">
+    <h1>Masataka's Tech Portfolio</h1>
+    <p>Learning, creating, and exploring information technology</p>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="active" href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="trivia.html">Trivia</a>
+  </nav>
+
+  <div class="page-layout">
+    <aside class="sidebar left-sidebar">
+      <h2>Useful Links</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://codepen.io/" target="_blank" rel="noopener noreferrer">CodePen</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="card intro">
+        <div>
+          <p class="eyebrow">WELCOME</p>
+          <h2>About Me</h2>
+          <p>
+            I am an information science student interested in artificial intelligence,
+            neural networks, robotics, and web development. I enjoy learning how software
+            can solve real-world problems and make technology more useful for people.
+          </p>
+          <p>
+            At university, I am developing my programming skills through Python,
+            JavaScript, MATLAB, and other technologies. My current goal is to understand
+            intelligent systems more deeply and create practical applications from what I learn.
+          </p>
+          <p>
+            In my free time, I like exploring new digital tools, improving small programs,
+            and studying topics related to machine learning.
+          </p>
+        </div>
+        <img src="profile.svg" alt="Illustration of a student working with a laptop and AI technology">
+      </section>
+    </main>
+
+    <aside class="sidebar right-sidebar">
+      <h2>Contact Me</h2>
+      <form class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" minlength="2" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+
+        <button type="submit">Send</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Created: July 2026</p>
+    <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

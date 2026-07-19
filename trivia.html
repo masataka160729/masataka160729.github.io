@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Masataka's Tech Portfolio | Trivia</title>
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="site-header">
+    <h1>Masataka's Tech Portfolio</h1>
+    <p>Learning, creating, and exploring information technology</p>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a class="active" href="trivia.html">Trivia</a>
+  </nav>
+
+  <div class="page-layout">
+    <aside class="sidebar left-sidebar">
+      <h2>Useful Links</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://codepen.io/" target="_blank" rel="noopener noreferrer">CodePen</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="card">
+        <p class="eyebrow">JAVASCRIPT ACTIVITY</p>
+        <h2>Technology Trivia Quiz</h2>
+        <p>Answer all five questions, then press the button to see your score.</p>
+
+        <form id="quiz-form" class="quiz-form">
+          <fieldset>
+            <legend>1. What does HTML mainly define?</legend>
+            <label><input type="radio" name="q1" value="0"> The color of a webpage</label>
+            <label><input type="radio" name="q1" value="1"> The structure of a webpage</label>
+            <label><input type="radio" name="q1" value="0"> The database server</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Which language is used to style a webpage?</legend>
+            <label><input type="radio" name="q2" value="0"> Python</label>
+            <label><input type="radio" name="q2" value="1"> CSS</label>
+            <label><input type="radio" name="q2" value="0"> SQL</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Which language can update webpage content dynamically?</legend>
+            <label><input type="radio" name="q3" value="1"> JavaScript</label>
+            <label><input type="radio" name="q3" value="0"> HTML only</label>
+            <label><input type="radio" name="q3" value="0"> CSS only</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>4. What is GitHub Pages used for?</legend>
+            <label><input type="radio" name="q4" value="0"> Editing photographs</label>
+            <label><input type="radio" name="q4" value="1"> Hosting a website online</label>
+            <label><input type="radio" name="q4" value="0"> Training a neural network</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>5. Which CSS feature is useful for responsive layouts?</legend>
+            <label><input type="radio" name="q5" value="1"> Grid or Flexbox</label>
+            <label><input type="radio" name="q5" value="0"> A text comment</label>
+            <label><input type="radio" name="q5" value="0"> An image file name</label>
+          </fieldset>
+
+          <button type="submit">Check My Score</button>
+          <button type="reset" class="secondary-button">Reset</button>
+          <div id="quiz-result" class="quiz-result" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    <aside class="sidebar right-sidebar">
+      <h2>Contact Me</h2>
+      <form class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" minlength="2" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+
+        <button type="submit">Send</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Created: July 2026</p>
+    <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

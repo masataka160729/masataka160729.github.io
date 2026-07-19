@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Masataka's Tech Portfolio | Portfolio</title>
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="site-header">
+    <h1>Masataka's Tech Portfolio</h1>
+    <p>Learning, creating, and exploring information technology</p>
+  </header>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a class="active" href="portfolio.html">Portfolio</a>
+    <a href="trivia.html">Trivia</a>
+  </nav>
+
+  <div class="page-layout">
+    <aside class="sidebar left-sidebar">
+      <h2>Useful Links</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://codepen.io/" target="_blank" rel="noopener noreferrer">CodePen</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="card">
+        <p class="eyebrow">MY WORK</p>
+        <h2>Portfolio</h2>
+        <p>This table summarizes some of my learning projects and technical activities.</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>Project</th>
+                <th>Description</th>
+                <th>Technology</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Neural Network Study</td>
+                <td>Implemented and analyzed a feedforward neural network for image classification.</td>
+                <td>Python</td>
+                <td>2026</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Sampling Method Experiment</td>
+                <td>Compared probabilistic sampling methods in a machine-learning model.</td>
+                <td>Python / NumPy</td>
+                <td>2026</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Image Processing Exercise</td>
+                <td>Created grayscale conversion, thresholding, and pseudo-color image effects.</td>
+                <td>MATLAB</td>
+                <td>2026</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Interactive Web Exercises</td>
+                <td>Built small responsive web pages with forms, layout styling, and user interaction.</td>
+                <td>HTML / CSS / JS</td>
+                <td>2026</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Game Programming</td>
+                <td>Developed simple animated games and interactive graphics.</td>
+                <td>Python / Pygame</td>
+                <td>2025</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <aside class="sidebar right-sidebar">
+      <h2>Contact Me</h2>
+      <form class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" minlength="2" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+
+        <button type="submit">Send</button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>Created: July 2026</p>
+    <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
